@@ -12,22 +12,18 @@
 ### Инструкция по чистому запуску
 1. Клонируйте репозиторий и перейдите в директорию проекта:
    ```bash
-   git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+   git clone https://github.com/Namulanga/trpo-pr13-Nandysheva
    cd trpo-pr13-Nandysheva
    ```
-2. Переключитесь на ветку с реализацией на Composition API:
-   ```bash
-   git checkout composition-api
-   ```
-3. Установите зависимости:
+2. Установите зависимости:
    ```bash
    npm install
    ```
-4. Запустите приложение в режиме разработки:
+3. Запустите приложение в режиме разработки:
    ```bash
    npm run dev
    ```
-5. Проверьте сборку для production:
+4. Проверьте сборку для production:
    ```bash
    npm run build
    ```
